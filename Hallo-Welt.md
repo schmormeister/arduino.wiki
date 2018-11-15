@@ -4,7 +4,7 @@
 
 ***
 # Schaltplan
-!https://github.com/schmormeister/arduino/blob/master/halloWelt/Blink_Schaltplan.png(Schaltplan)!
+![](https://github.com/schmormeister/arduino/blob/master/halloWelt/Blink_Schaltplan.png)
 
 ***
 

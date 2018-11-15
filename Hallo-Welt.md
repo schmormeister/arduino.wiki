@@ -9,7 +9,9 @@
 ***
 
 // HALLO WELT AUF ARDUINICH
+
 // Auf Pin13 und GND steckt eine LED
+
 // und die Blink 1*pro Sekunde
 
 int led = 13;                   

@@ -14,6 +14,7 @@
 ***
 <pre><code>
 //LED soll leuchten mit Schalter
+//delay(10) eine kleine Pause um den Tastenprell zu minimieren
 
 const int LED = 13;
 const int BUTTON = 7;

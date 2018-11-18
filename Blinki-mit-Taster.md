@@ -29,8 +29,10 @@ void loop() {
   val = digitalRead(BUTTON);
   if(val==HIGH){
     digitalWrite(LED, HIGH);
+    delay(10);
   } else {
     digitalWrite(LED, LOW);
+    delay(10);
   }
 }
 </code></pre>
